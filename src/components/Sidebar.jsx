@@ -20,7 +20,7 @@ import {
   BsFillCalendarFill,
 } from "react-icons/bs";
 import { TbNumbers } from "react-icons/tb";
-import { GoRequestChanges } from "react-icons/go";
+import { GoGitPullRequest } from "react-icons/go";
 import { IconContext } from "react-icons/lib";
 
 import { subjectIconsForSidebar } from "../config/icons";
@@ -42,7 +42,7 @@ const adminLinks = [
     link: "/dashboard/admin/requests",
     name: "Requests",
     component: (
-      <GoRequestChanges
+      <GoGitPullRequest
         size={34}
         className="text-indigo-600 hover:text-indigo-400 mx-[3px]"
       />

@@ -2,7 +2,7 @@ import React from "react";
 import { useCustomModal } from "./contexts/CustomModalContext";
 import CircularProgress from "./CircularProgress";
 import { MdLocationPin, MdOutlinePersonPinCircle } from "react-icons/md";
-import { GoRequestChanges } from "react-icons/go";
+import { GoGitPullRequest } from "react-icons/go";
 import { useData } from "./contexts/DataContext";
 import { usePopupModal } from "./contexts/PopupModalContext";
 import { useToast } from "./contexts/ToastContext";
@@ -256,7 +256,7 @@ const InventoryItem = ({ item, ...props }) => {
         {borrowers.length !== 0 && (
           <div className="flex items-start space-x-1 space-y-3 text-xs lg:text-sm flex-col">
             <span className="flex bg-indigo-500 p-1 rounded pr-[7px] mr-1 space-x-[5px] items-center">
-              <GoRequestChanges className="ml-[2px] mt-[3px]" size={14} />
+              <GoGitPullRequest className="ml-[2px] mt-[3px]" size={14} />
               <span className="">Borrowers</span>
             </span>
             <ul className="flex flex-col space-y-2">

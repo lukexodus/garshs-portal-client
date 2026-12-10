@@ -29,8 +29,10 @@ import { useEffect, useRef, useState } from "react";
 import * as React from "react";
 import { CAN_USE_DOM } from "../../utils/canUseDOM";
 
-import landscapeImage from "../../../../public/images/landscape.jpg";
-import yellowFlowerImage from "../../../../public/images/yellow-flower.jpg";
+// The sample buttons used to import from public/, which is gitignored and therefore
+// absent in a fresh clone. These placeholders live in src/ so the app builds anywhere.
+import landscapeImage from "../../../assets/samples/landscape.svg";
+import yellowFlowerImage from "../../../assets/samples/yellow-flower.svg";
 
 import {
   $createImageNode,

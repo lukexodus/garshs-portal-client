@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Forest placeholder">
+  <rect width="320" height="200" fill="#dfe7e4"/>
+  <path d="M0 150 L60 90 L110 150 Z" fill="#9fb3ac"/>
+  <path d="M80 150 L150 70 L220 150 Z" fill="#7f978f"/>
+  <path d="M180 150 L250 95 L320 150 Z" fill="#9fb3ac"/>
+  <rect y="150" width="320" height="50" fill="#c9d5d1"/>
+</svg>

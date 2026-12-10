@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Flower placeholder">
+  <rect width="200" height="200" fill="#eceee7"/>
+  <circle cx="100" cy="100" r="34" fill="#e8c547"/>
+  <circle cx="100" cy="100" r="14" fill="#b98f1d"/>
+  <path d="M100 138 L100 190" stroke="#6f8f5a" stroke-width="7"/>
+</svg>
