@@ -27,3 +27,8 @@ dist-ssr
 
 package-lock.json
 src/config/config.js
+
+# secrets
+*.pem
+.env.*
+!.env.example
