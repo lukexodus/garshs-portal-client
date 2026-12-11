@@ -162,7 +162,8 @@ const App = () => {
             <Route
               path="/"
               element={
-                <LayoutMax>
+                <RequireAuth>
+                  <LayoutMax>
                   <Suspense
                     fallback={
                       <div className="w-screen flex justify-center pt-40">
@@ -173,6 +174,7 @@ const App = () => {
                     <Home />
                   </Suspense>
                 </LayoutMax>
+                </RequireAuth>
               }
             />
 
