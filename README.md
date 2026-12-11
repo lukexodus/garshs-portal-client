@@ -26,6 +26,17 @@ npm run build    # production build into dist/
 npm run preview  # serve the built output
 ```
 
+Or build the image, which compiles and serves the app behind nginx:
+
+```bash
+docker build -t portal-client --build-arg VITE_API_URL=http://localhost:5000 .
+docker run -p 8080:80 portal-client
+```
+
+`VITE_API_URL` has to be a build argument rather than a runtime variable: Vite replaces
+`import.meta.env` at compile time. `nginx.conf` answers unknown paths with `index.html`, which
+the client-side router needs.
+
 The API must be running separately; see its README for the `docker compose` route. Point this
 client at it with `VITE_API_URL` (defaults to `http://localhost:5000`).
 
